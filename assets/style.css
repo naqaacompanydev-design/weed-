@@ -13,8 +13,8 @@ img{max-width:100%}
   --pine:#1d5c52;      /* primary */
   --apricot:#e8925a;   /* warm accent, used sparingly */
   --wa:#25d366; --wa-ink:#04230f;
-  --f-display:"Reem Kufi","IBM Plex Sans Arabic",Tahoma,sans-serif;
-  --f-body:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;
+  --f-display:"Cairo",Tahoma,sans-serif;
+  --f-body:"Cairo",Tahoma,"Segoe UI",sans-serif;
   --gut-l:max(16px, env(safe-area-inset-left, 0px));
   --gut-r:max(16px, env(safe-area-inset-right, 0px));
 }
@@ -142,7 +142,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
 .fbar .btn{min-height:50px}
 @media (min-width:860px){.fbar{display:none}}
 
-.hero h1.slogan{font-family:"Cairo","IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:900;font-size:clamp(2.8rem,8vw,5rem);line-height:1.15;color:var(--pine)}
+.hero h1.slogan{font-family:"Cairo",Tahoma,sans-serif;font-weight:900;font-size:clamp(2.8rem,8vw,5rem);line-height:1.15;color:var(--pine)}
 .hero h1.slogan span{display:block;margin-top:10px;font-weight:800;font-size:clamp(1.3rem,3.4vw,2rem);color:var(--ink)}
 
 /* ===== centered layout ===== */
