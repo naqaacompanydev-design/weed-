@@ -141,3 +141,6 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
 .fbar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:10px;background:var(--card);border-top:1px solid var(--line);padding:10px var(--gut-r) calc(10px + env(safe-area-inset-bottom,0px)) var(--gut-l)}
 .fbar .btn{min-height:50px}
 @media (min-width:860px){.fbar{display:none}}
+
+.hero h1.slogan{font-family:"Cairo","IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:900;font-size:clamp(2.8rem,8vw,5rem);line-height:1.15;color:var(--pine)}
+.hero h1.slogan span{display:block;margin-top:10px;font-weight:800;font-size:clamp(1.3rem,3.4vw,2rem);color:var(--ink)}
