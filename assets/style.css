@@ -144,3 +144,25 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
 
 .hero h1.slogan{font-family:"Cairo","IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:900;font-size:clamp(2.8rem,8vw,5rem);line-height:1.15;color:var(--pine)}
 .hero h1.slogan span{display:block;margin-top:10px;font-weight:800;font-size:clamp(1.3rem,3.4vw,2rem);color:var(--ink)}
+
+/* ===== centered layout ===== */
+.hero .wrap>div:first-child,.sec-head,.svc,.steps li,.checks li,footer .wrap{text-align:center}
+.sec-head{margin-inline:auto}
+.hero .lead{margin-inline:auto}
+.cta-row,.area{justify-content:center}
+.svc{align-items:center}
+.steps{max-width:960px;margin-inline:auto;gap:28px}
+.steps li{padding:56px 0 0}
+.steps li::before{right:50%;transform:translateX(50%)}
+.steps li::after{display:none}
+.why{grid-template-columns:minmax(0,1fr)!important}
+.why>*{min-width:0;width:100%;margin-inline:auto}
+.checks{max-width:760px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.checks li{flex-direction:column;align-items:center;gap:6px}
+.faq{margin-inline:auto}
+.faq summary{justify-content:center;gap:10px}
+footer .wrap{justify-content:center}
+@media (min-width:860px){
+ .services{grid-template-columns:repeat(3,1fr)}
+ .checks{grid-template-columns:repeat(2,1fr);max-width:640px}
+}
