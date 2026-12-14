@@ -21,6 +21,6 @@
   btn.addEventListener("click",function(){
     var done=function(){btn.textContent="تم النسخ";setTimeout(function(){btn.textContent="نسخ الرقم"},1800)};
     var sel=function(){var r=document.createRange();r.selectNodeContents(document.getElementById("phone"));var s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent="حدّد ونسخ";};
-    try{navigator.clipboard.writeText("0542929193").then(done,sel)}catch(e){sel()}
+    try{navigator.clipboard.writeText("0542768480").then(done,sel)}catch(e){sel()}
   });
 })();
